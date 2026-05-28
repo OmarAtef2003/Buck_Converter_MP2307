@@ -1,0 +1,36 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [Free Documents]
+   Generated File[Buck_Converter_MP2307.GTO]
+   Generated File[Buck_Converter_MP2307.GTP]
+   Generated File[Buck_Converter_MP2307.GTS]
+   Generated File[Buck_Converter_MP2307.GTL]
+   Generated File[Buck_Converter_MP2307.GBL]
+   Generated File[Buck_Converter_MP2307.GBS]
+   Generated File[Buck_Converter_MP2307.GBP]
+   Generated File[Buck_Converter_MP2307.GBO]
+   Generated File[Buck_Converter_MP2307.GM1]
+   Generated File[Buck_Converter_MP2307.GM2]
+   Generated File[Buck_Converter_MP2307.GM3]
+   Generated File[Buck_Converter_MP2307.GM5]
+   Generated File[Buck_Converter_MP2307.GM13]
+   Generated File[Buck_Converter_MP2307.GM15]
+   Generated File[Buck_Converter_MP2307.GM16]
+   Generated File[Buck_Converter_MP2307.GM20]
+   Generated File[Buck_Converter_MP2307.GM21]
+   Generated File[Buck_Converter_MP2307.GM23]
+   Generated File[Buck_Converter_MP2307.GM24]
+   Generated File[Buck_Converter_MP2307.GKO]
+   Generated File[Buck_Converter_MP2307.GPT]
+   Generated File[Buck_Converter_MP2307.GPB]
+   Generated File[Buck_Converter_MP2307.GD1]
+   Generated File[Buck_Converter_MP2307.GG1]
+   Generated File[Buck_Converter_MP2307.GM]
+   Generated File[Buck_Converter_MP2307.EXTREP]
+   Generated File[Buck_Converter_MP2307.REP]
+
+
+Files Generated   : 27
+Documents Printed : 0
+
+Finished Output Generation At 9:52:04 PM On 5/28/2026
